@@ -18,7 +18,12 @@ anonymous messaging and feedback platform where users can:
 ```bash
 npx create-next-app@latest
 ```
-
+## install zod
+```bash
+npm i zod
+```
+* Zod is a TypeScript-first schema validation library.
+* Zod helps you check whether data follows the structure and rules you expect.
 
 ## Getting Started
 
